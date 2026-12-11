@@ -209,6 +209,7 @@
  .site-header{grid-template-columns:minmax(0,1fr);gap:16px;padding-block:20px 12px}
  .site-header .wordmark{font-size:clamp(26px,7vw,34px)}
  .site-header nav{justify-self:start;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12px;line-height:1.5}
+ .site-header nav a{display:inline-flex;align-items:center;min-height:44px}
  .hero-carousel .carousel-track{height:clamp(260px,calc(100svh - 240px),560px);min-height:0;max-height:none}
  .hero-side-label{top:8px;font-size:10px}
  .carousel-toolbar{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding-block:8px}
