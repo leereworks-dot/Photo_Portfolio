@@ -1,0 +1,198 @@
+[
+  {
+    "year": "2026",
+    "items": [
+      "<와작>&<껄렁하게, 춤을> 공연 스페인 투어 사진·영상 아카이빙 촬영",
+      "국가유산청 & 내셔널 지오그래픽 어패럴 주최 포토크루 촬영 및 단체 전시 참여",
+      "브레이킹 프로젝트 — SBS문화재단·한국브레이킹연맹 사진 참여",
+      "D.I.S.C.O 아시아 왁킹 댄스 배틀 사진 촬영",
+      "성수 LCDC 최용준·최지원 사진 2인전 아티스트 토크 촬영 및 편집",
+      "B-on Top (Breaking On Top) Monthly Breaking Battle No.48 사진",
+      "수원연극축제 — 이동형 퍼포먼스 <껄렁하게, 춤을> 공연 사진 촬영",
+      "World Breaking Classic & A-Friday Night No.103 — 브레이킹 배틀 대회 사진 촬영",
+      "공연 <무수한 실패담> 영상 스케치",
+      "B-on Top (Breaking On Top) Monthly Breaking Battle No.49 촬영",
+      "아티스트 개인 프로필/사진/영상 촬영 (B-Boy Poker / Dancer Juhye-Ko / BIRDIE)",
+      "노원구 거리예술축제 <EXPAND> 전체 스케치",
+      "B-on Top (Breaking On Top) Monthly Breaking Battle No.50 촬영",
+      "상주 유소년 축구대회 — 청주 유나이티드 팀 촬영",
+      "하름채 — 청소업체 대표 프로필 및 청소도구 촬영",
+      "서울문화재단 서울거리예술센터 창작지원 사업 선정 프로젝트 <너무나 무른> 이동형 퍼포먼스 공연 사진 촬영"
+    ],
+    "fields": [
+      {
+        "id": "performance",
+        "label": "공연 · 거리공연",
+        "items": [
+          "<와작>&<껄렁하게, 춤을> 공연 스페인 투어 사진·영상 아카이빙 촬영",
+          "수원연극축제 — 이동형 퍼포먼스 <껄렁하게, 춤을> 공연 사진 촬영",
+          "공연 <무수한 실패담> 영상 스케치",
+          "노원구 거리예술축제 <EXPAND> 전체 스케치",
+          "서울문화재단 서울거리예술센터 창작지원 사업 선정 프로젝트 <너무나 무른> 이동형 퍼포먼스 공연 사진 촬영"
+        ]
+      },
+      {
+        "id": "exhibition",
+        "label": "전시 · 문화",
+        "items": [
+          "국가유산청 & 내셔널 지오그래픽 어패럴 주최 포토크루 촬영 및 단체 전시 참여",
+          "성수 LCDC 최용준·최지원 사진 2인전 아티스트 토크 촬영 및 편집"
+        ]
+      },
+      {
+        "id": "battle",
+        "label": "배틀 · 대회",
+        "items": [
+          "브레이킹 프로젝트 — SBS문화재단·한국브레이킹연맹 사진 참여",
+          "D.I.S.C.O 아시아 왁킹 댄스 배틀 사진 촬영",
+          "B-on Top (Breaking On Top) Monthly Breaking Battle No.48 사진",
+          "World Breaking Classic & A-Friday Night No.103 — 브레이킹 배틀 대회 사진 촬영",
+          "B-on Top (Breaking On Top) Monthly Breaking Battle No.49 촬영",
+          "B-on Top (Breaking On Top) Monthly Breaking Battle No.50 촬영"
+        ]
+      },
+      {
+        "id": "portrait",
+        "label": "프로필 · 인물",
+        "items": [
+          "아티스트 개인 프로필/사진/영상 촬영 (B-Boy Poker / Dancer Juhye-Ko / BIRDIE)"
+        ]
+      },
+      {
+        "id": "other",
+        "label": "기타 촬영",
+        "items": [
+          "상주 유소년 축구대회 — 청주 유나이티드 팀 촬영",
+          "하름채 — 청소업체 대표 프로필 및 청소도구 촬영"
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2025",
+    "items": [
+      "시드니 오페라하우스 주최 KOREAN STREET DANCE 퍼포먼스 <와작 WAZAC> 및 워크샵 사진·영상",
+      "02.15 <브레이킹 프로젝트> SBS문화재단·대한브레이킹연맹 사진 참여",
+      "08.23 <브레이킹 프로젝트> SBS문화재단·한국브레이킹연맹 사진 참여",
+      "B-on Top (Breaking On Top) Monthly Breaking Battle No.46 사진",
+      "서울거리예술축제 퍼포먼스 <WAZAC> 사진·영상",
+      "댄싱노원 — B-on Top No.47 · 퍼포먼스 대회 · 올장르 배틀 대회 사진",
+      "이동형 퍼포먼스 <껄렁하게, 춤을> 공연 사진 촬영 — 공연 홍보물 촬영",
+      "카운트원 — 올장르 댄스 배틀 사진 촬영"
+    ],
+    "fields": [
+      {
+        "id": "performance",
+        "label": "공연 · 거리공연",
+        "items": [
+          "시드니 오페라하우스 주최 KOREAN STREET DANCE 퍼포먼스 <와작 WAZAC> 및 워크샵 사진·영상",
+          "서울거리예술축제 퍼포먼스 <WAZAC> 사진·영상",
+          "이동형 퍼포먼스 <껄렁하게, 춤을> 공연 사진 촬영 — 공연 홍보물 촬영"
+        ]
+      },
+      {
+        "id": "battle",
+        "label": "배틀 · 대회",
+        "items": [
+          "02.15 <브레이킹 프로젝트> SBS문화재단·대한브레이킹연맹 사진 참여",
+          "08.23 <브레이킹 프로젝트> SBS문화재단·한국브레이킹연맹 사진 참여",
+          "B-on Top (Breaking On Top) Monthly Breaking Battle No.46 사진",
+          "댄싱노원 — B-on Top No.47 · 퍼포먼스 대회 · 올장르 배틀 대회 사진",
+          "카운트원 — 올장르 댄스 배틀 사진 촬영"
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "items": [
+      "R16 세계 브레이킹 대회 중국대표 선발전 — 베이징",
+      "B-on Top Monthly Breaking Battle 총 4회 사진",
+      "Experimental Dance Battle <Youniverse> 사진",
+      "Experimental Dance Battle <Grimmmjam> 사진",
+      "World Breaking Classic & A-Friday Night No.102 사진",
+      "서울아트마켓 PAMS 링크 선정작 <와작> 사진·영상",
+      "댄서 개인 프로필 사진·영상, 그래피티 사진 등"
+    ],
+    "fields": [
+      {
+        "id": "performance",
+        "label": "공연 · 거리공연",
+        "items": [
+          "서울아트마켓 PAMS 링크 선정작 <와작> 사진·영상"
+        ]
+      },
+      {
+        "id": "battle",
+        "label": "배틀 · 대회",
+        "items": [
+          "R16 세계 브레이킹 대회 중국대표 선발전 — 베이징",
+          "B-on Top Monthly Breaking Battle 총 4회 사진",
+          "Experimental Dance Battle <Youniverse> 사진",
+          "Experimental Dance Battle <Grimmmjam> 사진",
+          "World Breaking Classic & A-Friday Night No.102 사진"
+        ]
+      },
+      {
+        "id": "other",
+        "label": "기타 촬영",
+        "items": [
+          "댄서 개인 프로필 사진·영상, 그래피티 사진 등"
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "items": [
+      "World Breaking Classic & A-Friday Night No.101 한국대표 선발전 사진",
+      "Freestyle Session 세계 브레이킹 대회 중국대표 선발전 사진",
+      "Freestyle Session 세계 브레이킹 대회 한국대표 선발전 사진",
+      "댄싱노원 — B-on Top No.43 · 퍼포먼스 대회 · 올장르 배틀 대회"
+    ],
+    "fields": [
+      {
+        "id": "battle",
+        "label": "배틀 · 대회",
+        "items": [
+          "World Breaking Classic & A-Friday Night No.101 한국대표 선발전 사진",
+          "Freestyle Session 세계 브레이킹 대회 중국대표 선발전 사진",
+          "Freestyle Session 세계 브레이킹 대회 한국대표 선발전 사진",
+          "댄싱노원 — B-on Top No.43 · 퍼포먼스 대회 · 올장르 배틀 대회"
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2016–2018",
+    "items": [
+      "한국 영화 현장 스틸 포토그래퍼",
+      "중국 드라마 현장 스틸 포토그래퍼"
+    ],
+    "fields": [
+      {
+        "id": "cinema",
+        "label": "영화 · 드라마 스틸",
+        "items": [
+          "한국 영화 현장 스틸 포토그래퍼",
+          "중국 드라마 현장 스틸 포토그래퍼"
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2013",
+    "items": [
+      "경희대 체육학과 농구·체조·배구 경기 사진 촬영"
+    ],
+    "fields": [
+      {
+        "id": "other",
+        "label": "기타 촬영",
+        "items": [
+          "경희대 체육학과 농구·체조·배구 경기 사진 촬영"
+        ]
+      }
+    ]
+  }
+]
